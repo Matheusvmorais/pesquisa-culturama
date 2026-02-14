@@ -11,8 +11,8 @@
     </header>
     <section>
         <form action="" method="get">
-            <fieldset>
-                <!--DADOS PESSOAIS-->
+            <!-- <fieldset>
+                
                 
                 <legend>Dados pessoais</legend>
                 <label for="userName">Nome</label>
@@ -33,8 +33,23 @@
                 <label for="userImage">Uploado de foto</label>
                 <input type="file" accept="image/*" name="userImage">
 
+            </fieldset> -->
+
+            <fieldset>
+                <legend>Perfil</legend>
+
+                <p>Gênero:</p>
+                <input type="radio" name="uderGender" value="Feminino">
+                <label for="userGender">Feminino</label>
+
+                <input type="radio" name="uderGender" value="Masculino">
+                <label for="userGender">Masculino</label>
+
+                <input type="radio" name="uderGender" value="notInformed">
+                <label for="userGender">Prefiro não informar</label>
             </fieldset>
-            
+
+
             <br>
             <button type="submit">Enviar</button><br>
             
